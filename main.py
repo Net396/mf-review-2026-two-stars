@@ -8,6 +8,7 @@ import os
 # The star rating up front makes it read as a review, and the
 # unopened hobby gear is the specific detail that lands it;
 # "character growth" is the critic's final sting.
+# Kept under the limit so it reads aloud in one breath.
 TEXT = (
     "2/5 stars: 365-day slow burn where the protagonist buys "
     "$400 of hobby gear, never opens it, and calls crying in a "
