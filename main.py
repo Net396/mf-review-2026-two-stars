@@ -1,12 +1,17 @@
 """Funniest One-Line Review of Your Own Life in 2026.
 
 One line, at most 160 characters, written to entry.txt.
-Drafted for this contest, then reviewed and rewritten with a second
-model's feedback before this final version was kept.
+Written as a star-rated critic's review of the year.
 """
 import os
 
-TEXT = '2/5 stars: 365-day slow burn where the protagonist buys $400 of hobby gear, never opens it, and calls crying in a Trader Joe\'s parking lot "character growth."'
+# The star rating up front makes it read as a review, and the
+# unopened hobby gear is the specific detail that lands it.
+TEXT = (
+    "2/5 stars: 365-day slow burn where the protagonist buys "
+    "$400 of hobby gear, never opens it, and calls crying in a "
+    "Trader Joe's parking lot \"character growth.\""
+)
 
 
 def main():
